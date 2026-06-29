@@ -12,7 +12,7 @@
     "lint": "tsc --noEmit && eslint"
   },
   "devDependencies": {
-    "@babel/core": "^7.28.5",
+    "@babel/core": "^7.29.6",
     "@babel/preset-env": "^7.28.5",
     "@babel/runtime": "^7.28.4",
     "@eslint/compat": "^2.0.0",
